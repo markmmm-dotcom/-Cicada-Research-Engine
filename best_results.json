@@ -1,0 +1,121 @@
+{
+  "29b769d896f63565a48d51da213c7f5eb425b433055a748e4623cf251bb565d2": {
+    "ciphertext": "KCD MPMHYH GDNDHGMC DWRPWD NKXYPDN XWLWJIW MPVCDGN.",
+    "updated_at": "2026-11-28T16:28:47.690459+00:00",
+    "results": [
+      {
+        "key": "UZHEFMFOAWCITRLSQABODTSENU",
+        "plaintext": "CHE TSTONO FEREOFTH ESASSE RCENSER ESISWAS TSTHEFR.",
+        "score": -160.34210736493392,
+        "quadgram_score": -163.19925022207678,
+        "dictionary_score": 0.14285714285714285
+      },
+      {
+        "key": "QMHEVXRAUDPWTSZIKGBFJCNOLY",
+        "plaintext": "PHE TITALA RESEARTH ENGINE SPOLIES ONWNDUN TICHERS.",
+        "score": -170.1415859139907,
+        "quadgram_score": -175.85587162827642,
+        "dictionary_score": 0.2857142857142857
+      },
+      {
+        "key": "QKUSWZHTYLGVAIDRCPFMXBENOJ",
+        "plaintext": "GUS ARATOT HSISTHAU SEPRES IGNORSI NEVELYE ARBUSHI.",
+        "score": -172.54590660150126,
+        "quadgram_score": -175.40304945864412,
+        "dictionary_score": 0.14285714285714285
+      },
+      {
+        "key": "VJHAYZNIUBCDSLWEKGQFPTROMX",
+        "plaintext": "CHA SESIMI NALAINSH ARGERA LCOMEAL ORDRBUR SETHANL.",
+        "score": -172.6165642801431,
+        "quadgram_score": -175.47370713728597,
+        "dictionary_score": 0.14285714285714285
+      },
+      {
+        "key": "XKHEBQRAUDTWCSFIMGYJZPNOLV",
+        "plaintext": "THE CICALA RESEARCH ENGINE STOLIES ONWNDUN CIPHERS.",
+        "score": -172.79007393577396,
+        "quadgram_score": -181.36150250720254,
+        "dictionary_score": 0.42857142857142855
+      }
+    ]
+  },
+  "d7b7b217fd7024a4f9e4550aa964431d4a7b617ab96bb0f555ba1536f072fb38": {
+    "ciphertext": "VBF CJCYAY MFLFYMCB FUPJUF LVRAJFL RUXUEQU CJIBFML.",
+    "updated_at": "2026-11-28T17:15:05.382943+00:00",
+    "results": [
+      {
+        "key": "LHTBDEZMCIQSRKXGUOVFNPYWAJ",
+        "plaintext": "PHE TITALA RESEARTH ENGINE SPOLIES ONWNDUN TICHERS.",
+        "score": -170.1415859139907,
+        "quadgram_score": -175.85587162827642,
+        "dictionary_score": 0.2857142857142857
+      },
+      {
+        "key": "LHTWYEZBCIXSRVMGUOFQNPKDAJ",
+        "plaintext": "PHE TITALA RESEARTH ENGINE SPOLIES ONDNYUN TICHERS.",
+        "score": -170.79078341863388,
+        "quadgram_score": -176.5050691329196,
+        "dictionary_score": 0.2857142857142857
+      },
+      {
+        "key": "RIHKLTQJDEXOCPMBYNVFSWZUAG",
+        "plaintext": "WIT HEHARA CTOTACHI TSBEST OWNRETO NSUSLYS HEDITCO.",
+        "score": -171.53267427784746,
+        "quadgram_score": -174.38981713499032,
+        "dictionary_score": 0.14285714285714285
+      },
+      {
+        "key": "OUAJLSWCBRQIHZMPYDFKENGVTX",
+        "plaintext": "NUS ARATOT HSISTHAU SEPRES INDORSI DEVELYE ARBUSHI.",
+        "score": -172.50820648532698,
+        "quadgram_score": -175.36534934246984,
+        "dictionary_score": 0.14285714285714285
+      },
+      {
+        "key": "MHSVBAWQTEYLNKJGUOPFRCXDIZ",
+        "plaintext": "CHA SESIMI NALAINSH ARGERA LCOMEAL ORDRBUR SETHANL.",
+        "score": -172.6165642801431,
+        "quadgram_score": -175.47370713728597,
+        "dictionary_score": 0.14285714285714285
+      }
+    ]
+  },
+  "65f48161666ecfcc7c1228c29f0e2eb3a858bec0566bdd106f66594f30414751": {
+    "ciphertext": "ZIT EOEQRQ KTLTQKEI TFUOFT LZXROTL XFAFGVF EOHITKL QFR LTQKEITL YGK KTHTQZTR HQZZTKFL OF EGDHSTB ZTBZ",
+    "model_version": "ngram_v2",
+    "updated_at": "2026-11-28T17:59:53.853040+00:00",
+    "results": [
+      {
+        "key": "VWFKEDPRICSNXJMBALHOQUZYTG",
+        "plaintext": "GIO EMEALA SONOASEI ODQMDO NGYLMON YDVDPUD EMRIOSN ADL NOASEION TPS SOROAGOL RAGGOSDN MD EPKRHOW GOWG",
+        "score": -4.6797078300817585,
+        "bigram_score": -2.7969938905878253,
+        "trigram_score": -4.41580496717771,
+        "quadgram_score": -6.149234730054151,
+        "language_score": -5.213041163415092,
+        "dictionary_score": 0.26666666666666666
+      },
+      {
+        "key": "KJVWUANOIBESFCMGRPZTDQHYXL",
+        "plaintext": "LIT UMURPR ETSTREUI TADMAT SLYPMTS YAKANQA UMOITES RAP STREUITS XNE ETOTRLTP ORLLTEAS MA UNWOZTJ LTJL",
+        "score": -4.769366658537028,
+        "bigram_score": -2.796131623397251,
+        "trigram_score": -4.369632259448392,
+        "quadgram_score": -6.095898083608905,
+        "language_score": -5.169366658537029,
+        "dictionary_score": 0.2
+      },
+      {
+        "key": "FMVPSTNLRKICJXHQODBEWGZUYA",
+        "plaintext": "ARE SHSODO IECEOISR ETWHTE CAUDHEC UTFTNGT SHLREIC OTD CEOISREC YNI IELEOAED LOAAEITC HT SNPLBEM AEMA",
+        "score": -4.790112088462214,
+        "bigram_score": -2.6205621427539376,
+        "trigram_score": -4.2512532592069165,
+        "quadgram_score": -6.001468531523435,
+        "language_score": -5.056778755128881,
+        "dictionary_score": 0.13333333333333333
+      }
+    ]
+  }
+}

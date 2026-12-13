@@ -1,0 +1,27 @@
+# Secrets & environment variables (NEVER commit .env!)
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Auto-generated binary n-gram caches (rebuilt automatically on first run)
+data/.ngram_cache_*.pkl
+*.pkl
+
+# Local SQLite research database (uncomment to ignore local runs)
+research.db
+*.db-journal
+*.db-wal
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
