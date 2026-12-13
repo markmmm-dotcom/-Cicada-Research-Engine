@@ -118,10 +118,8 @@ This is a **fully open, public community project**. Researchers, cryptanalysts, 
 
 Feel free to modify, extend, redistribute, or build your own tools on top of this engine — no permission required.
 
----
+I only have one personal request: please remember where it all started.
+**Original creator: Mark**
 
-## License — Public Domain (No Copyright)
-
-This project is dedicated to the **Public Domain** under [The Unlicense](LICENSE).
-
-There is **no copyright** on this codebase: anyone is free to copy, modify, improve, publish, use, or distribute this software for any purpose, commercial or non-commercial, without restrictions or attribution requirements.
+Original repository:
+https://github.com/markmmm-dotcom/-Cicada-Research-Engine
