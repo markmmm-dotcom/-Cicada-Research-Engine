@@ -107,6 +107,21 @@ Open **http://localhost:8501** in your browser.
 
 ---
 
-## License
+## Contributing & Open Collaboration
 
-MIT License — see [LICENSE](LICENSE).
+This is a **fully open, public community project**. Researchers, cryptanalysts, developers, and Cicada 3301 enthusiasts from anywhere in the world are welcome to:
+
+- **Fork** the repository and experiment with new cipher hypotheses or AI prompts
+- **Improve** the n-gram models, add new languages, or optimize the SIMD solvers
+- **Open Pull Requests** with new cryptanalysis tools, bug fixes, or verified findings
+- **Share Issues & Discussions** to test ideas on unsolved *Liber Primus* pages together
+
+Feel free to modify, extend, redistribute, or build your own tools on top of this engine — no permission required.
+
+---
+
+## License — Public Domain (No Copyright)
+
+This project is dedicated to the **Public Domain** under [The Unlicense](LICENSE).
+
+There is **no copyright** on this codebase: anyone is free to copy, modify, improve, publish, use, or distribute this software for any purpose, commercial or non-commercial, without restrictions or attribution requirements.
